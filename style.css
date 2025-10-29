@@ -18,6 +18,10 @@ a{
 a:hover{
     color: var(--ser_bg);
 }
+.nav-s li a i{
+    font-size: 22px;
+    color:var(--mug_bg);
+}
 .head{
     height: 80vh;
 }
@@ -100,7 +104,7 @@ a:hover{
     background-color: var(--bac_cl);
     color: white;
 }
-i{  
+.info i{  
     /* border: 2px solid red; */
     font-size: 25px;
     border-radius: 50%;
